@@ -1,3 +1,5 @@
+import { productImage } from "../api/demo-api.js";
+
 function appendReservationDetail(container, label, value) {
   const line = document.createElement("p");
   line.className = "mt-1 text-sm text-slate-600";
@@ -81,7 +83,7 @@ export function createReservationCarte(reservation, product) {
 
   if (product && product.image) {
     const image = document.createElement("img");
-    image.src = `http://localhost:3000${product.image}`;
+    image.src = productImage(product.image);
     image.alt = reservation.productName;
     image.className =
       "h-24 w-24 shrink-0 rounded-xl bg-slate-50 object-contain";
@@ -116,4 +118,5 @@ export function createReservationCarte(reservation, product) {
 
   return card;
 }
+
 

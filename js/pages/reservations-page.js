@@ -1,3 +1,5 @@
+import { setupDemoNotice } from "../api/demo-api.js";
+
 import {
   getReservations,
   confirmReservation,
@@ -131,3 +133,6 @@ list.addEventListener("click", async (event) => {
     });
   }
 });
+
+
+setupDemoNotice();

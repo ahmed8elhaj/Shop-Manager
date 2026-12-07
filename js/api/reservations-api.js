@@ -1,10 +1,12 @@
+import { apiFetch } from "./demo-api.js";
+
 const emailInput = document.getElementById("reservation-email");
 
 export async function getReservations() {
   const email = emailInput.value.trim().toLowerCase();
 
-  const response = await fetch(
-    `http://localhost:3000/api/reservations?email=${email}`,
+  const response = await apiFetch(
+    `/api/reservations?email=${encodeURIComponent(email)}`,
   );
 
   if (!response.ok) {
@@ -31,7 +33,7 @@ export async function sendReservation(form, product) {
     notes: formData.get("notes") || "",
   };
 
-  const response = await fetch("http://localhost:3000/api/reservations", {
+  const response = await apiFetch("/api/reservations", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(reservation),
@@ -41,8 +43,8 @@ export async function sendReservation(form, product) {
 }
 
 async function updateReservationStatus(reservationId, status) {
-  const response = await fetch(
-    `http://localhost:3000/api/reservations/${reservationId}`,
+  const response = await apiFetch(
+    `/api/reservations/${reservationId}`,
     {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },

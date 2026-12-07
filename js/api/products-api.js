@@ -1,5 +1,7 @@
+import { apiFetch } from "./demo-api.js";
+
 export async function getProducts() {
-  const response = await fetch("http://localhost:3000/api/products");
+  const response = await apiFetch("/api/products");
 
   if (!response.ok) {
     throw new Error("Unable to load products: " + response.status);
@@ -29,8 +31,8 @@ export async function searchAndFilterProduct(
   if (inStock !== "") {
     param.append("inStock", inStock);
   }
-  const response = await fetch(
-    `http://localhost:3000/api/products?${param.toString()}`,
+  const response = await apiFetch(
+    `/api/products?${param.toString()}`,
   );
 
   if (!response.ok) {
@@ -44,3 +46,4 @@ export async function searchAndFilterProduct(
   }
   return products;
 }
+

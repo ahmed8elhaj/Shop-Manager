@@ -1,3 +1,5 @@
+import { setupDemoNotice } from "../api/demo-api.js";
+
 import { getProducts, searchAndFilterProduct } from "../api/products-api.js";
 import { createProductCart } from "../ui/product-card.js";
 import { showLoader, hideLoader, showError } from "../ui/alerts.js";
@@ -100,3 +102,6 @@ function showCategories(products) {
 
 renderBasket();
 showProducts();
+
+
+setupDemoNotice();

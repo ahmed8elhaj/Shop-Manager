@@ -1,0 +1,37 @@
+/* A clean responsive presentation for the original ShopEase interface. */
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#182537}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f9!important;color:#172234;line-height:1.5}
+body>header{margin:0!important;padding:20px clamp(20px,5vw,72px)!important;max-width:none!important;background:#fff;border-bottom:1px solid #e1e6ec;gap:20px;display:flex;align-items:center;justify-content:space-between}
+body>header>div,body>header>a:first-child{font-size:29px;letter-spacing:-1px;font-weight:760}
+#openPanel{display:inline-flex;align-items:center;gap:8px;min-height:40px;font-size:14px;padding:9px 17px;background:#203148;color:white;border-radius:8px}
+.basket-label{font-size:14px}
+.demo-notice{font-size:12px;color:#415876;background:#e7edf6;border-bottom:1px solid #dbe3ee;padding:10px clamp(20px,5vw,72px)}
+body>main{max-width:1350px!important;margin:auto;padding:30px clamp(18px,5vw,60px)!important}
+body>main>div:first-child{padding-left:0!important}
+body>main h1{font-size:clamp(34px,4vw,52px)!important;line-height:1.05;letter-spacing:-2px}
+body>main>div:first-child>p:last-child{font-size:17px!important;color:#617184}
+body>main>div:nth-child(2){margin:28px 0!important;padding:20px!important;box-shadow:0 4px 18px #17223408}
+body>main>div:nth-child(2)>div{margin-top:12px!important;align-items:flex-end;gap:12px}
+body>main>div:nth-child(2)>div>div{flex:1;min-width:150px}
+body>main>div:nth-child(2) input,body>main>div:nth-child(2) select{width:100%;min-height:39px;background:#f2f5f8;padding:8px 12px!important;border:1px solid #dce3eb;border-radius:8px}
+body>main>div:nth-child(3){margin:18px 0!important}
+body>main>div:nth-child(3)>p{margin:0 0 6px!important}
+#products-contonair{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px!important}
+#products-contonair>article{width:auto!important;max-width:none!important;border-radius:13px;padding:16px!important;gap:10px}
+#products-contonair img{height:130px!important;width:100%;object-fit:contain!important;background:#f0f3f7;border-radius:9px}
+#products-contonair button{padding:9px 12px!important;min-height:38px;width:auto!important;height:auto!important;font-size:11px;font-weight:700;border-radius:7px;background:#203148}
+#products-contonair h5{font-size:18px}
+#products-contonair article>p{font-size:14px}
+#yellowPanel{background:#e8edf5!important;color:#172234;min-width:min(100%,400px)}
+#form-yellowPanel{margin-top:10px!important;bottom:auto!important}
+#form-yellowPanel input,#form-yellowPanel textarea{padding:8px 10px;border:1px solid #cbd5e1;background:#fff;font-size:14px}
+#form-yellowPanel input[readonly]{color:#526276}
+#form-yellowPanel button{background:#203148}
+.demo-search{display:block;margin-top:10px;padding:8px 12px;color:white;background:#203148;border-radius:7px;font-weight:600}
+.preview-mode #openPanel{pointer-events:none}
+.preview-mode .demo-notice{font-size:11px;padding-block:5px}
+.preview-mode main{padding-top:19px!important}
+.preview-mode #products-contonair img{height:106px!important}
+@media(max-width:700px){body>main{padding:22px 18px!important}#products-contonair{grid-template-columns:repeat(2,minmax(0,1fr))}body>header{padding:14px 18px!important}body>main>div:nth-child(2)>div>div{min-width:130px}#products-contonair>article{padding:12px!important}#products-contonair img{height:110px!important}}
+@media(max-width:440px){#products-contonair{grid-template-columns:1fr}body>main>div:nth-child(2)>div>div{min-width:100%}}

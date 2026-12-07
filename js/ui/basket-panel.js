@@ -1,3 +1,5 @@
+import { productImage } from "../api/demo-api.js";
+
 import { basket, removeFromBasket } from "../basket.js";
 import { sendReservation } from "../api/reservations-api.js";
 
@@ -93,7 +95,7 @@ function createProductBasketCart(product) {
     "flex w-full items-center gap-4 rounded-xl bg-white p-4";
 
   const productImg = document.createElement("img");
-  productImg.src = `http://localhost:3000${product.image}`;
+  productImg.src = productImage(product.image);
   productImg.alt = product.name;
   productImg.className = "h-auto w-28 shrink-0 object-contain sm:w-36";
 
@@ -183,3 +185,4 @@ formYellowPanel.addEventListener("submit", async (event) => {
     submitButton.disabled = false;
   }
 });
+

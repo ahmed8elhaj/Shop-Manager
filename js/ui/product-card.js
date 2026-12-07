@@ -1,3 +1,5 @@
+import { productImage } from "../api/demo-api.js";
+
 export function createProductCart(element, onAddToBasket) {
   // Create product card
   const productCarte = document.createElement("article");
@@ -7,7 +9,7 @@ export function createProductCart(element, onAddToBasket) {
   productCarte.dataset.id = "product-" + element.id;
   // Create product image
   const productImg = document.createElement("img");
-  productImg.src = `http://localhost:3000${element.image}`;
+  productImg.src = productImage(element.image);
   productImg.alt = element.name;
   productImg.className = "h-48 w-full object-contain";
   productCarte.appendChild(productImg);
@@ -94,3 +96,4 @@ export function createProductCart(element, onAddToBasket) {
 
   return productCarte;
 }
+

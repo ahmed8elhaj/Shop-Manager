@@ -11,6 +11,7 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
       referrerpolicy="no-referrer"
     />
+      <link rel="stylesheet" href="./demo-style.css" />
   </head>
   <body class="bg-gray-100">
     <header class="m-6 px-10 flex items-center justify-between">
@@ -19,10 +20,10 @@
       </div>
       
       <button
-        id="openPanel"
+        id="openPanel" aria-label="Open basket"
         class="text-blue-500 font-bold text-4xl hover:text-blue-800"
       >
-        <i class="fa-solid fa-cart-shopping"></i>
+        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><span class="basket-label">Basket</span>
       </button>
     </header>
 
@@ -102,7 +103,6 @@
          <button class="bg-green-600 text-white px-4 py-2 rounded font-medium hover:bg-green-700"><a href="confirm.html">View Reservation</a></button>
         </div>
 
-      </div>
       </div>
 
       <div id="products-contonair" class="flex flex-wrap gap-4"></div>
@@ -198,3 +198,4 @@
 
   </body>
 </html>
+

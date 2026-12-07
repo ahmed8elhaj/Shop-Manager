@@ -35,3 +35,26 @@ body>main>div:nth-child(3)>p{margin:0 0 6px!important}
 .preview-mode #products-contonair img{height:106px!important}
 @media(max-width:700px){body>main{padding:22px 18px!important}#products-contonair{grid-template-columns:repeat(2,minmax(0,1fr))}body>header{padding:14px 18px!important}body>main>div:nth-child(2)>div>div{min-width:130px}#products-contonair>article{padding:12px!important}#products-contonair img{height:110px!important}}
 @media(max-width:440px){#products-contonair{grid-template-columns:1fr}body>main>div:nth-child(2)>div>div{min-width:100%}}
+
+/* Keep filters compact so products remain visible above the fold. */
+body>main>div:nth-child(2)>div {
+  display:grid!important;grid-template-columns:1.3fr 1fr .8fr 1.3fr;align-items:end;
+}
+body>main>div:nth-child(2)>div>div {min-width:0}
+body>main>div:nth-child(2)>div>div:last-child {
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:end;
+}
+body>main>div:nth-child(2)>div>div:last-child>label:first-child {display:none}
+body>main>div:nth-child(2)>div>div:last-child>div {min-width:0}
+.preview-mode body>header,.preview-mode>header{padding-block:12px!important}
+.preview-mode main>div:first-child h1{font-size:37px!important}
+.preview-mode main>div:nth-child(2){margin:15px 0!important;padding:12px!important}
+.preview-mode main>div:nth-child(2)>p{display:none}
+.preview-mode main>div:nth-child(2)>div{margin-top:6px!important}
+.preview-mode main>div:nth-child(2)>div input,.preview-mode main>div:nth-child(2)>div select{min-height:30px;padding:5px 8px!important}
+.preview-mode main>div:nth-child(3){margin:12px 0!important}
+.preview-mode main>div:nth-child(3)>p{display:none}
+.preview-mode #products-contonair>article{padding:10px!important;gap:5px}
+.preview-mode #products-contonair img{height:106px!important}
+@media(max-width:850px){body>main>div:nth-child(2)>div{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){body>main>div:nth-child(2)>div{grid-template-columns:1fr}}

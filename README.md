@@ -89,3 +89,8 @@ ID and the new status, not a product ID or a manual stock update.
 4. Confirm or cancel a pending reservation and check that the displayed status
    updates. Try an email with no matches, then stop the API and repeat a search
    to check the connection error message.
+
+
+## Hosted portfolio demo
+
+The deployed version uses a browser-only demo API with fictional products, original SVG product illustrations, and the fixed customer email `demo@example.com`. Catalog, filters, basket, reservations, confirmation, cancellation and stock restoration work locally in each browser. No real payments, personal data, or network writes are processed. On localhost, API requests still use the original port 3000 backend; append `?demo=1` to test without it.
